@@ -1,0 +1,10 @@
+{
+    "enabledPlugins": {
+        "mcp-apps@mcp-apps": true
+    },
+    "permissions": {
+        "allow": [
+            "WebFetch(*)"
+        ]
+    }
+}

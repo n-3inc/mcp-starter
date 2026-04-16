@@ -1,0 +1,9 @@
+{
+    "mcpServers": {
+        "default-server": {
+            "type": "streamable-http",
+            "url": "http://localhost:8787/mcp?tools=get-time",
+            "note": "For Streamable HTTP connections, add this URL directly in your MCP Client"
+        }
+    }
+}

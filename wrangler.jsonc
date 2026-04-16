@@ -1,0 +1,18 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "mcp-starter",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-01-26",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true
+	},
+	"limits": {
+		"cpu_ms": 120000, // 120 seconds
+	},
+	"ai": {
+		"binding": "AI"
+	}
+}
